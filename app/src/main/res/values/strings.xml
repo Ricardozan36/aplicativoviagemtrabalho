@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">Minha Viagem!</string>
+    <string name="Back" />
+    <string name="texto_adicionar_destino">Adicionar destino</string>
+
+</resources>

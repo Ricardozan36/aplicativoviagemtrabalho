@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginHorizontal="8dp"
+    android:layout_marginVertical="4dp"
+    app:cardCornerRadius="10dp"
+    app:cardElevation="2dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="16dp"
+        android:gravity="center_vertical">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/tvItemCategoria"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="#1976D2"
+                android:textSize="10sp"
+                android:textStyle="bold"
+                android:textAllCaps="true"
+                tools:text="HOTEL" />
+
+            <TextView
+                android:id="@+id/tvItemNome"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="#212121"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                tools:text="Nome da Despesa" />
+
+            <TextView
+                android:id="@+id/tvItemData"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="12sp"
+                android:textColor="#757575"
+                tools:text="20/03/2026" />
+
+            <TextView
+                android:id="@+id/tvItemViagemVinculada"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:textSize="11sp"
+                android:textColor="#1976D2"
+                android:textStyle="bold|italic"
+                tools:text="🏷️ Viagem: Trabalho" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginEnd="12dp"
+            android:gravity="end">
+
+            <TextView
+                android:id="@+id/tvItemValorReal"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="#455A64"
+                android:textSize="13sp"
+                tools:text="R$ 0,00" />
+
+            <TextView
+                android:id="@+id/tvItemValorConvertido"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="#1565C0"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                tools:text="€ 0,00" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <ImageButton
+                android:id="@+id/btnEditar"
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:src="@android:drawable/ic_menu_edit"
+                app:tint="#4CAF50"
+                android:contentDescription="Editar" />
+
+            <ImageButton
+                android:id="@+id/btnDeletar"
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:layout_marginStart="4dp"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:src="@android:drawable/ic_menu_delete"
+                app:tint="#F44336"
+                android:contentDescription="Excluir" />
+        </LinearLayout>
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

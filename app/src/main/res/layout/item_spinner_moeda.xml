@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:padding="12dp"
+    android:gravity="center_vertical">
+
+    <!-- Emoji da Bandeira -->
+    <TextView
+        android:id="@+id/tvEmojiBandeira"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="20sp"
+        android:layout_marginEnd="12dp" />
+
+    <!-- Código da Moeda (BRL, USD...) -->
+    <!-- O layout_weight="1" faz ele ocupar o espaço restante, empurrando a seta -->
+    <TextView
+        android:id="@+id/tvCodigoMoeda"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="#333333" />
+
+    <!-- Ícone da Setinha -->
+    <ImageView
+        android:id="@+id/ivSetaSpinner"
+        android:layout_width="18dp"
+        android:layout_height="18dp"
+        android:src="@drawable/ic_arrow_down"
+        android:contentDescription="Abrir"
+        app:tint="#757575" />
+
+</LinearLayout>

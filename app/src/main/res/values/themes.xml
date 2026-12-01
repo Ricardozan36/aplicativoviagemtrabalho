@@ -1,0 +1,126 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.SeuProjeto" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="android:windowTranslucentStatus">true</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+    </style>
+
+    <style name="Theme.AplicativoViagem" parent="Base.Theme.AplicativoViagem" />
+
+    <style name="BotaoCalculadora" parent="Widget.MaterialComponents.Button">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_margin">6dp</item>
+        <item name="android:layout_gravity">fill</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:paddingTop">20dp</item>
+        <item name="android:paddingBottom">20dp</item>
+
+        <item name="cornerRadius">20dp</item>
+
+        <item name="android:textSize">24sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="BotaoCalculadora.Numero" parent="BotaoCalculadora">
+        <item name="backgroundTint">#2D2D37</item>
+        <item name="android:textColor">#FFFFFF</item>
+    </style>
+
+    <style name="BotaoCalculadora.Operador" parent="BotaoCalculadora">
+        <item name="backgroundTint">#3E414D</item>
+        <item name="android:textColor">#4CAF50</item>
+    </style>
+
+    <style name="BotaoCalculadora.Especial" parent="BotaoCalculadora">
+        <item name="backgroundTint">#3E414D</item>
+        <item name="android:textColor">#FF5252</item>
+    </style>
+
+    <style name="BotaoCalculadora.Igual" parent="BotaoCalculadora">
+        <item name="backgroundTint">#7C4DFF</item>
+        <item name="android:textColor">#FFFFFF</item>
+    </style>
+
+
+
+
+    <style name="CategoryCardStyle">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">80dp</item>
+        <item name="android:layout_columnWeight">1</item>
+        <item name="android:layout_margin">4dp</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+        <item name="android:foreground">?attr/selectableItemBackground</item>
+        <item name="cardCornerRadius">10dp</item>
+        <item name="cardElevation">2dp</item>
+        <item name="cardBackgroundColor">#FFFFFF</item>
+    </style>
+
+    <style name="CategoryContentStyle">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">match_parent</item>
+        <item name="android:gravity">center</item>
+        <item name="android:orientation">vertical</item>
+    </style>
+
+    <style name="CatStyle">
+        <item name="android:layout_width">90dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:orientation">vertical</item>
+        <item name="android:gravity">center</item>
+        <item name="android:padding">10dp</item>
+        <item name="android:background">?android:attr/selectableItemBackgroundBorderless</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+    </style>
+
+    <style name="IconStyle">
+        <item name="android:layout_width">32dp</item>
+        <item name="android:layout_height">32dp</item>
+    </style>
+
+    <style name="TextStyle">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textSize">11sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">#333333</item>
+        <item name="android:layout_marginTop">4dp</item>
+    </style>
+
+    <style name="CatStyleModal">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_columnWeight">1</item>
+        <item name="android:gravity">center</item>
+        <item name="android:padding">12dp</item>
+        <item name="android:orientation">vertical</item>
+        <item name="android:background">?attr/selectableItemBackground</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+    </style>
+
+    <style name="CalendarioCustom" parent="Theme.MaterialComponents.Light.Dialog">
+        <item name="colorPrimary">#2196F3</item>
+        <item name="colorAccent">#2196F3</item>
+
+        <item name="android:buttonBarPositiveButtonStyle">@style/BotaoCalendarioAzul</item>
+        <item name="android:buttonBarNegativeButtonStyle">@style/BotaoCalendarioAzul</item>
+
+        <item name="android:datePickerMode">calendar</item>
+    </style>
+
+    <style name="BotaoCalendarioAzul" parent="Widget.MaterialComponents.Button.TextButton">
+        <item name="android:textColor">#2196F3</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="ShapeAppearance.MaterialComponents.SmallComponent" parent="ShapeAppearance.MaterialComponents.SmallComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+
+
+</resources>

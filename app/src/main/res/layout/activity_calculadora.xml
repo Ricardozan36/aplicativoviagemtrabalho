@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#121212"
+    android:padding="12dp"
+    android:fitsSystemWindows="true"
+    tools:context=".CalculadoraActivity">
+
+    <LinearLayout
+        android:id="@+id/layoutVisor"
+        android:layout_width="0dp"
+        android:layout_height="180dp"
+        android:background="#1E1E26"
+        android:elevation="8dp"
+        android:gravity="bottom|end"
+        android:orientation="vertical"
+        android:padding="24dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <TextView
+            android:id="@+id/tvOperacao"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="#80FFFFFF"
+            android:textSize="20sp"
+            tools:text="150 + 50" />
+
+        <TextView
+            android:id="@+id/tvVisor"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="0"
+            android:textColor="#FFFFFF"
+            android:textSize="56sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <GridLayout
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginTop="16dp"
+        android:columnCount="4"
+        android:rowCount="5"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/layoutVisor">
+
+        <Button
+            android:id="@+id/btnC"
+            style="@style/BotaoCalculadora.Especial"
+            android:layout_rowWeight="1"
+            android:layout_columnWeight="1"
+            android:text="C" />
+
+        <Button
+            android:id="@+id/btnDiv"
+            style="@style/BotaoCalculadora.Operador"
+            android:layout_rowWeight="1"
+            android:layout_columnWeight="1"
+            android:text="÷" />
+
+        <Button
+            android:id="@+id/btnMult"
+            style="@style/BotaoCalculadora.Operador"
+            android:layout_rowWeight="1"
+            android:layout_columnWeight="1"
+            android:text="×" />
+
+        <Button
+            android:id="@+id/btnApagar"
+            style="@style/BotaoCalculadora.Especial"
+            android:layout_rowWeight="1"
+            android:layout_columnWeight="1"
+            android:text="⌫" />
+
+        <Button
+            android:id="@+id/btn7"
+            style="@style/BotaoCalculadora.Numero"
+            android:layout_rowWeight="1"
+            android:layout_columnWeight="1"
+            android:text="7" />
+
+        <Button
+            android:id="@+id/btn8"
+            style="@style/BotaoCalculadora.Numero"
+            android:layout_rowWeight="1"
+            android:layout_columnWeight="1"
+            android:text="8" />
+
+        <Button
+            android:id="@+id/btn9"
+            style="@style/BotaoCalculadora.Numero"
+            android:layout_rowWeight="1"
+            android:layout_columnWeight="1"
+            android:text="9" />
+
+        <Button
+            android:id="@+id/btnSub"
+            style="@style/BotaoCalculadora.Operador"
+            android:layout_rowWeight="1"
+            android:layout_columnWeight="1"
+            android:text="-" />
+
+        <Button
+            android:id="@+id/btn4"
+            style="@style/BotaoCalculadora.Numero"
+            android:layout_rowWeight="1"
+            android:layout_columnWeight="1"
+            android:text="4" />
+
+        <Button
+            android:id="@+id/btn5"
+            style="@style/BotaoCalculadora.Numero"
+            android:layout_rowWeight="1"
+            android:layout_columnWeight="1"
+            android:text="5" />
+
+        <Button
+            android:id="@+id/btn6"
+            style="@style/BotaoCalculadora.Numero"
+            android:layout_rowWeight="1"
+            android:layout_columnWeight="1"
+            android:text="6" />
+
+        <Button
+            android:id="@+id/btnSoma"
+            style="@style/BotaoCalculadora.Operador"
+            android:layout_rowWeight="1"
+            android:layout_columnWeight="1"
+            android:text="+" />
+
+        <Button
+            android:id="@+id/btn1"
+            style="@style/BotaoCalculadora.Numero"
+            android:layout_rowWeight="1"
+            android:layout_columnWeight="1"
+            android:text="1" />
+
+        <Button
+            android:id="@+id/btn2"
+            style="@style/BotaoCalculadora.Numero"
+            android:layout_rowWeight="1"
+            android:layout_columnWeight="1"
+            android:text="2" />
+
+        <Button
+            android:id="@+id/btn3"
+            style="@style/BotaoCalculadora.Numero"
+            android:layout_rowWeight="1"
+            android:layout_columnWeight="1"
+            android:text="3" />
+
+        <Button
+            android:id="@+id/btnPonto"
+            style="@style/BotaoCalculadora.Numero"
+            android:layout_rowWeight="1"
+            android:layout_columnWeight="1"
+            android:text="." />
+
+        <Button
+            android:id="@+id/btn0"
+            style="@style/BotaoCalculadora.Numero"
+            android:layout_rowWeight="1"
+            android:layout_columnSpan="2"
+            android:layout_columnWeight="1"
+            android:text="0" />
+
+        <Button
+            android:id="@+id/btnIgual"
+            style="@style/BotaoCalculadora.Igual"
+            android:layout_rowWeight="1"
+            android:layout_columnSpan="2"
+            android:layout_columnWeight="1"
+            android:text="=" />
+
+    </GridLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

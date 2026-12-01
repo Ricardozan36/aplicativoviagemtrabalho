@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:background="@drawable/shape_dialog_fundo"
+    tools:ignore="NamespaceTypo">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Selecione uma Despesa!"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:layout_gravity="center"
+        android:layout_marginBottom="24dp"
+        android:textColor="#333333"
+        tools:ignore="HardcodedText" />
+
+    <GridLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:columnCount="3"
+        android:alignmentMode="alignMargins">
+
+        <LinearLayout android:id="@+id/btnCatHotel" style="@style/CatStyleModal" tools:ignore="UseCompoundDrawables">
+            <ImageView android:layout_width="48dp" android:layout_height="48dp" android:src="@drawable/ic_hotel" android:contentDescription="Hotel" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Hotel" android:textSize="12sp" android:textStyle="bold" tools:ignore="HardcodedText"/>
+        </LinearLayout>
+
+        <LinearLayout android:id="@+id/btnCatComida" style="@style/CatStyleModal" tools:ignore="UseCompoundDrawables">
+            <ImageView android:layout_width="48dp" android:layout_height="48dp" android:src="@drawable/ic_refeicao" android:contentDescription="Refeição" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Refeição" android:textSize="12sp" android:textStyle="bold" tools:ignore="HardcodedText" />
+        </LinearLayout>
+
+        <LinearLayout android:id="@+id/btnCatTaxi" style="@style/CatStyleModal" tools:ignore="UseCompoundDrawables">
+            <ImageView android:layout_width="48dp" android:layout_height="48dp" android:src="@drawable/ic_taxi" android:contentDescription="Taxi" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Taxi/Uber" android:textSize="12sp" android:textStyle="bold" tools:ignore="HardcodedText" />
+        </LinearLayout>
+
+        <LinearLayout android:id="@+id/btnCatVoos" style="@style/CatStyleModal" tools:ignore="UseCompoundDrawables">
+            <ImageView android:layout_width="48dp" android:layout_height="48dp" android:src="@drawable/ic_flight" android:contentDescription="Voos" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Vôos" android:textSize="12sp" android:textStyle="bold" tools:ignore="HardcodedText"/>
+        </LinearLayout>
+
+        <LinearLayout android:id="@+id/btnCatSeguro" style="@style/CatStyleModal" tools:ignore="UseCompoundDrawables">
+            <ImageView android:layout_width="48dp" android:layout_height="48dp" android:src="@drawable/ic_seguro" android:contentDescription="Seguros" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Seguros" android:textSize="12sp" android:textStyle="bold" tools:ignore="HardcodedText" />
+        </LinearLayout>
+
+        <LinearLayout android:id="@+id/btnCatNet" style="@style/CatStyleModal" tools:ignore="UseCompoundDrawables">
+            <ImageView android:layout_width="48dp" android:layout_height="48dp" android:src="@drawable/ic_internet" android:contentDescription="Internet" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Internet" android:textSize="12sp" android:textStyle="bold" tools:ignore="HardcodedText" />
+        </LinearLayout>
+
+        <LinearLayout android:id="@+id/btnCatLazer" style="@style/CatStyleModal" tools:ignore="UseCompoundDrawables">
+            <ImageView android:layout_width="48dp" android:layout_height="48dp" android:src="@drawable/ic_passeios" android:contentDescription="Lazer" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Lazer/Passeios" android:textSize="12sp" android:textStyle="bold" tools:ignore="HardcodedText" />
+        </LinearLayout>
+
+        <LinearLayout android:id="@+id/btnCatBarco" style="@style/CatStyleModal" tools:ignore="UseCompoundDrawables">
+            <ImageView android:layout_width="48dp" android:layout_height="48dp" android:src="@drawable/ic_navio" android:contentDescription="Maritimo" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Maritimo" android:textSize="12sp" android:textStyle="bold" tools:ignore="HardcodedText" />
+        </LinearLayout>
+
+        <LinearLayout android:id="@+id/btnCatExtra" style="@style/CatStyleModal" tools:ignore="UseCompoundDrawables">
+            <ImageView android:layout_width="48dp" android:layout_height="48dp" android:src="@drawable/ic_compras" android:contentDescription="Extras" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Compras" android:textSize="12sp" android:textStyle="bold" tools:ignore="HardcodedText" />
+        </LinearLayout>
+
+        <LinearLayout android:id="@+id/btnCatBus" style="@style/CatStyleModal" tools:ignore="UseCompoundDrawables">
+            <ImageView android:layout_width="48dp" android:layout_height="48dp" android:src="@drawable/transporte_publico" android:contentDescription="Bus" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Transp. Público" android:textSize="12sp" android:textStyle="bold" tools:ignore="HardcodedText" />
+        </LinearLayout>
+
+        <LinearLayout android:id="@+id/btnCatVaga" style="@style/CatStyleModal" tools:ignore="UseCompoundDrawables">
+            <ImageView android:layout_width="48dp" android:layout_height="48dp" android:src="@drawable/estacionamento" android:contentDescription="Estacionamento" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Estacionamento" android:textSize="12sp" android:textStyle="bold" tools:ignore="HardcodedText" />
+        </LinearLayout>
+
+        <LinearLayout android:id="@+id/btnCatPresentes" style="@style/CatStyleModal" tools:ignore="UseCompoundDrawables">
+            <ImageView android:layout_width="48dp" android:layout_height="48dp" android:src="@drawable/presentes" android:contentDescription="Presentes" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Presentes" android:textSize="12sp" android:textStyle="bold" tools:ignore="HardcodedText"/>
+        </LinearLayout>
+
+        <LinearLayout android:id="@+id/btnCatCombustivel" style="@style/CatStyleModal" tools:ignore="UseCompoundDrawables">
+            <ImageView android:layout_width="48dp" android:layout_height="48dp" android:src="@drawable/ic_fuel" android:contentDescription="Combustível" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Combustível" android:textSize="12sp" android:textStyle="bold" tools:ignore="HardcodedText"/>
+        </LinearLayout>
+
+        <LinearLayout android:id="@+id/btnCatPedagio" style="@style/CatStyleModal" tools:ignore="UseCompoundDrawables">
+            <ImageView android:layout_width="48dp" android:layout_height="48dp" android:src="@drawable/ic_toll" android:contentDescription="Pedágio" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Pedágios" android:textSize="12sp" android:textStyle="bold" tools:ignore="HardcodedText"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/btnCatMercado" style="@style/CatStyleModal" tools:ignore="UseCompoundDrawables">
+            <ImageView
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:src="@drawable/ic_mercado"
+                android:contentDescription="Mercado" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Mercado" android:textSize="12sp" android:textStyle="bold" tools:ignore="HardcodedText"/>
+        </LinearLayout>
+
+    </GridLayout>
+</LinearLayout>
